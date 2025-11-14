@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+eggs/
+*.egg
+
+# Installer logs
+pip-log.txt
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# PyCharm / VSCode
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Data/outputs
+seva_employees.csv
+
+# Secrets
+*.pem
+.env
+
+# Notebook checkpoints
+.ipynb_checkpoints/
